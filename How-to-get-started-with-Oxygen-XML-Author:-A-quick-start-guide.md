@@ -30,7 +30,7 @@ Oxygen XML is a robust tool with several product offerings. These can be found i
 
 Some of these products include the Oxygen XML Editor, Oxygen XML Author, Oxygen XML Developer, Oxygen JSON Editor, and many more.
 
-For the purpose of this tutorial, we will be exploring the Oxygen XML Author.
+For the purpose of this tutorial, we will be using the Oxygen XML Author.
 
 ## Downloading Oxygen XML Author
 
@@ -61,7 +61,7 @@ In this tutorial, I will be sticking to the Windows OS but of course–you can c
 
 <img width="272" alt="unnamed" src="https://github.com/user-attachments/assets/40349525-2600-4445-98ba-152080b636ba">
 
-**Note:** The license key is typically made up of 9 lines of text.
+**Note:** The license key is typically 9 lines of text and only allows you to activate a 30-day free trial.
 
 Once you have pasted it in, click on “OK”. You should now see the main application interface. This is how it looks like below:
 
