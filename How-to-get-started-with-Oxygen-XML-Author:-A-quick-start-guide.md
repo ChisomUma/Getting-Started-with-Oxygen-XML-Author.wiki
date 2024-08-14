@@ -9,7 +9,7 @@ _Target audience: **Junior to mid-level technical writers who want to learn how 
 ## Introduction
 Oxygen XML is a powerful authoring tool for creating structured content in XML format. It is Java-based, so it’s compatible with most commonly used operating systems (OS), such as Windows, Mac OS, and Linux.
 
-In this how-to tutorial, I will show you how to get started with Oxygen XML Author. It is useful for junior—and mid-level technical writers who want to learn how to use this tool.
+In this how-to tutorial, I will show you how to get started with Oxygen XML Author. It is useful for junior-mid-level technical writers who want to learn how to use this tool, but even very experienced folks who haven't tried this tool before can jump right in :).
 
 ## Prerequisite 
 
