@@ -36,28 +36,29 @@ For the purpose of this tutorial, we will be using the Oxygen XML Author.
 
 To get started, the first thing you want to do is request a trial license key from the [Get a Trial Page](https://www.oxygenxml.com/xml\_editor/register.html). To do this, follow the steps below:
 
-1. Fill out the submission form with the required details. Choose the “**Obtain a Free Trial as a Guest”** option if don’t already have an account. Otherwise, you can choose the “**Sign in with existing account**” option.
+**Step 1:** Fill out the submission form with the required details. Choose the “**Obtain a Free Trial as a Guest”** option if don’t already have an account. Otherwise, you can choose the “**Sign in with existing account**” option.
 
 ![unnamed](https://github.com/user-attachments/assets/8cb3b1cd-4f9a-43b1-9626-42c13584e93e)
 
 
 Once you have completely filled out the required details, hit “**Submit**” and check your email for an automated response containing your license key.
 
-2. To download Oxygen XML Author, first navigate to **Products** \> **Oxygen XML Author**. The page should look like this:
+**Step 2:** To download Oxygen XML Author, first navigate to **Products** \> **Oxygen XML Author**. The page should look like this:
 
 ![unnamed](https://github.com/user-attachments/assets/80990ed4-7b45-4b76-812f-d1b45c54373b)
 
 Click on download\!
 
-3. On the next page, you are presented with several available OS options for downloading Oxygen XML author.
+**Step 3:** On the next page, you are presented with several available OS options for downloading Oxygen XML author.
 
 ![unnamed](https://github.com/user-attachments/assets/67c01502-894a-481f-afff-64ae2390e489)
 
 
 In this tutorial, I will be sticking to the Windows OS but of course–you can choose any OS of your choice, then click download. The file should start downloading immediately. 
 
-4. After downloading, follow the prompt instructions on your desktop or computer. Welcome to **Oxygen XML Author 26.1**\!  
-5. Select “Use a license key”, then copy and paste your license key into the provided box. 
+**Step 4:** After downloading, follow the prompt instructions on your desktop or computer. Welcome to **Oxygen XML Author 26.1**\!  
+
+**Step 5:** Select “Use a license key”, then copy and paste your license key into the provided box. 
 
 <img width="272" alt="unnamed" src="https://github.com/user-attachments/assets/40349525-2600-4445-98ba-152080b636ba">
 
