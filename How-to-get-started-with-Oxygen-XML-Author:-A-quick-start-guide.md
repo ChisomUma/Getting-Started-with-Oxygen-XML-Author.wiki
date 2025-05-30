@@ -36,7 +36,7 @@ For the purpose of this tutorial, we will be using the Oxygen XML Author.
 
 To get started, the first thing you want to do is request a trial license key from the [Get a Trial Page](https://www.oxygenxml.com/xml\_editor/register.html). To do this, follow the steps below:
 
-**Step 1:** Fill out the submission form with the required details. Choose the “**Obtain a Free Trial as a Guest”** option if don’t already have an account. Otherwise, you can choose the “**Sign in with existing account**” option.
+**Step 1:** Fill out the submission form with the required details. Choose the “**Obtain a Free Trial as a Guest”** option if you don’t already have an account. Otherwise, you can choose the “**Sign in with existing account**” option.
 
 ![unnamed](https://github.com/user-attachments/assets/8cb3b1cd-4f9a-43b1-9626-42c13584e93e)
 
