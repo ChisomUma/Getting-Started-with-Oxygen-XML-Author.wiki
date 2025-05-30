@@ -58,7 +58,7 @@ In this tutorial, I will be sticking to the Windows OS but of course–you can c
 
 **Step 4:** After downloading, follow the prompt instructions on your desktop or computer. Welcome to **Oxygen XML Author 26.1**\!  
 
-**Step 5:** Select “Use a license key”, then copy and paste your license key into the provided box. 
+**Step 5:** Select **Use a license key**, then copy and paste your license key into the provided box. 
 
 <img width="272" alt="unnamed" src="https://github.com/user-attachments/assets/40349525-2600-4445-98ba-152080b636ba">
 
