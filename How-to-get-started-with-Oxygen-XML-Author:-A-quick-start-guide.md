@@ -64,7 +64,7 @@ In this tutorial, I will be sticking to the Windows OS but of course–you can c
 
 **Note:** The license key is typically 9 lines of text and only allows you to activate a 30-day free trial.
 
-Once you have pasted it in, click on “OK”. You should now see the main application interface. This is how it looks like below:
+Once you have pasted it in, click **OK**. You should now see the main application interface. This is how it looks like below:
 
 ![unnamed](https://github.com/user-attachments/assets/5a7f4d1e-1d8f-424b-9c1f-4c9378365d5c)
 
