@@ -47,7 +47,7 @@ Once you have completely filled out the required details, hit “**Submit**” a
 
 ![unnamed](https://github.com/user-attachments/assets/80990ed4-7b45-4b76-812f-d1b45c54373b)
 
-Click on **Download**\!
+Click on **Download**\
 
 **Step 3:** On the next page, you are presented with several available OS options for downloading Oxygen XML author.
 
